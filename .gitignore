@@ -1,0 +1,20 @@
+# Python venv and cache
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# FAISS index
+index/
+
+# Streamlit temp
+.streamlit/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/

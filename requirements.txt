@@ -1,0 +1,9 @@
+streamlit
+PyPDF2
+faiss-cpu
+sentence-transformers
+transformers
+langchain>=0.2.10
+langchain-community>=0.2.10
+langchain-huggingface>=0.0.3
+python-dotenv
